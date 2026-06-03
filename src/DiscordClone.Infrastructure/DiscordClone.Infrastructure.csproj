@@ -1,0 +1,15 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\DiscordClone.Domain\DiscordClone.Domain.csproj" />
+    <ProjectReference Include="..\DiscordClone.Application\DiscordClone.Application.csproj" />
+    <ProjectReference Include="..\DiscordClone.SharedContracts\DiscordClone.SharedContracts.csproj" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+</Project>

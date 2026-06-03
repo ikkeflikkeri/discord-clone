@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/DiscordClone.Application/DiscordClone.Application.csproj" />
+    <Project Path="src/DiscordClone.BlazorApp/DiscordClone.BlazorApp.csproj" />
+    <Project Path="src/DiscordClone.Domain/DiscordClone.Domain.csproj" />
+    <Project Path="src/DiscordClone.Infrastructure/DiscordClone.Infrastructure.csproj" />
+    <Project Path="src/DiscordClone.SharedContracts/DiscordClone.SharedContracts.csproj" />
+    <Project Path="src/DiscordClone.WebApi/DiscordClone.WebApi.csproj" />
+  </Folder>
+</Solution>
